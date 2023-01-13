@@ -11,8 +11,8 @@ The functions included in this repository are
 
 ## Description of Scripts
 - read_polish.m --> read the single variables contained in the raw file for PROTEUS dataset
-- read_polish_mpdacs*yymmddHHMMSS*.m --> read the single variables contained in the raw file for MPDACS dataset
-- process_*yymmddHHMMSS*.m --> call the processing function for each measured variable
+- read_polish_mpdacs_example.m --> read the single variables contained in the raw file for MPDACS dataset
+- process_mpdacs_example.m --> call the processing function for each measured variable
  
 # Glossary
 - PROTEUS \- Portable RObotic TEchnology for Unmanned Survey
