@@ -13,6 +13,6 @@ Description of Scripts
 - read_polish.m --> read the single variables contained in the raw file
  
 # Glossary
-PROTEUS - Portable RObotic TEchnology for Unmanned Survey
-MPDACS  - Multi Purpose Data Acquisition Control System
-CTD probe - Conductivity Temperature Depth probe
+- PROTEUS \- Portable RObotic TEchnology for Unmanned Survey
+- MPDACS  \- Multi Purpose Data Acquisition Control System
+- CTD probe \- Conductivity Temperature Depth probe
