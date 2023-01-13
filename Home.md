@@ -10,7 +10,9 @@ The functions included in this repository are
 - process_float.m --> treating datasets collected by instruments which behaved similarly to a drifter. This function removes the outliers, average data points over one meter depth or over one second, output processed matrix
 
 ## Description of Scripts
-- read_polish.m --> read the single variables contained in the raw file
+- read_polish.m --> read the single variables contained in the raw file for PROTEUS dataset
+- read_polish_mpdacs*yymmddHHMMSS*.m --> read the single variables contained in the raw file for MPDACS dataset
+- process_*yymmddHHMMSS*.m --> call the processing function for each measured variable
  
 # Glossary
 - PROTEUS \- Portable RObotic TEchnology for Unmanned Survey
